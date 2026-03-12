@@ -1,0 +1,28 @@
+.buttonContent {
+  margin-top: 1rem;
+  text-align: end;
+}
+
+.buttonContent button {
+  border-radius: 0.8rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0.5rem;
+  width: 8rem;
+  font-size: 1.2rem;
+}
+
+.buttonContent button :hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.buttonContent button:active {
+  transform: translateY(0);
+}
+
+.buttonContent button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
